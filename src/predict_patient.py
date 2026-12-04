@@ -12,11 +12,11 @@ model = joblib.load(model_file)
 patient = pd.DataFrame(
     [
         {
-            "age": 70,
-            "treatment_group": 1,
-            "distance_km": 80,
-            "missed_visits": 3,
-            "adverse_events": 2,
+            "age": 30,
+"treatment_group": 0,
+"distance_km": 5,
+"missed_visits": 0,
+"adverse_events": 0,
         }
     ]
 )

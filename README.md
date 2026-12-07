@@ -10,7 +10,7 @@ This project uses fictional clinical trial data to predict whether a patient may
 
 
 
-\- Learn Python and machine learning
+\- Use Python and machine learning
 
 \- Build and evaluate a prediction model
 
